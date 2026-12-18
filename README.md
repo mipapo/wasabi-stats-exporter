@@ -47,6 +47,18 @@ After running the service, Prometheus can scrape metrics from:
 http://localhost:8080/metrics
 ```
 
+## Command-line Flags
+- `--listen-address`: Address on which to expose metrics, in the form `host:port`. Default: `:8080` (all network interfaces).
+
+Examples:
+```sh
+# listen on a different port
+./wasabi_exporter --listen-address=:8081
+
+# listen only on a single interface
+./wasabi_exporter --listen-address=10.0.1.15:8080
+```
+
 ## Environment Variables
 - `WASABI_API_KEYS`: A comma-separated list of Wasabi API keys in the format `account_name=API_KEY`.
 
